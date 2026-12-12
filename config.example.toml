@@ -1,0 +1,16 @@
+[qq]
+ws_url = "ws://127.0.0.1:3001"
+token = ""     # OneBot WebSocket 服务端的访问令牌
+account = ""   # 通过 LLBot 登录的 QQ 号
+friends = []   # 要自动回复的好友 QQ 号，例如 ["123456789", "987654321"]
+preview = true # 先在窗口预览回复，确认后改为 false
+
+[ai]
+base_url = "https://api.siliconflow.cn/v1"
+model = "Qwen/Qwen3.5-4B"
+api_key = "" # 在此填写 API 密钥
+style = "像平常发 QQ 消息一样，口语化，每次一两句。"
+
+[desktop]
+auto_send_on_start = false # 设为 true 后，双击 start.cmd 即启动桌面自动发送
+chat_title = "" # 独立 QQ 私聊窗口的标题
